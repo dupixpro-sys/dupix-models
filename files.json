@@ -1,0 +1,72 @@
+[
+ {
+  "level": "smart",
+  "name": "Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+  "bytes": 1107409952,
+  "sha256": "089d75c52f4b7ffc56ba998ffc50aae89fcafc755f9e7208aacca281dca6c2ae",
+  "from": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct-GGUF/resolve/52d6c8ffea26cc873ac5ad116f8631268d7eb503/Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+  "parts": null
+ },
+ {
+  "level": "smart",
+  "name": "mmproj-Qwen3VL-2B-Instruct-Q8_0.gguf",
+  "bytes": 445053216,
+  "sha256": "f9a68fabba69c3b81e153367b2c7521030b0fa8bb0de400c9599c8e6725f9c82",
+  "from": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct-GGUF/resolve/52d6c8ffea26cc873ac5ad116f8631268d7eb503/mmproj-Qwen3VL-2B-Instruct-Q8_0.gguf",
+  "parts": null
+ },
+ {
+  "level": "pro",
+  "name": "Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+  "bytes": 2497281664,
+  "sha256": "66358cb18bb6b3b1b6675aa412c7a88ef01d228f481184d13668e5201c730a0a",
+  "from": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct-GGUF/resolve/1cd86afb9a95c410a6038ab3b40d8b578c892266/Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+  "parts": [
+   {
+    "name": "Qwen3VL-4B-Instruct-Q4_K_M.gguf.part1",
+    "bytes": 2000000000
+   },
+   {
+    "name": "Qwen3VL-4B-Instruct-Q4_K_M.gguf.part2",
+    "bytes": 497281664
+   }
+  ]
+ },
+ {
+  "level": "pro",
+  "name": "mmproj-Qwen3VL-4B-Instruct-Q8_0.gguf",
+  "bytes": 453974304,
+  "sha256": "30ba2c7dd3127a4561b6cba9d13d0f711c91bdb38742e2f56d73c8cb596bd06d",
+  "from": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct-GGUF/resolve/1cd86afb9a95c410a6038ab3b40d8b578c892266/mmproj-Qwen3VL-4B-Instruct-Q8_0.gguf",
+  "parts": null
+ },
+ {
+  "level": "max",
+  "name": "Qwen3VL-8B-Instruct-Q4_K_M.gguf",
+  "bytes": 5027784800,
+  "sha256": "67d1659bfe71b89d50b45a4ad1a9e5b997e5bb16ce5da66a6a6167abd569e9e2",
+  "from": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF/resolve/f982a07559d4a2f6c8744d840bf6fccab30eea96/Qwen3VL-8B-Instruct-Q4_K_M.gguf",
+  "parts": [
+   {
+    "name": "Qwen3VL-8B-Instruct-Q4_K_M.gguf.part1",
+    "bytes": 2000000000
+   },
+   {
+    "name": "Qwen3VL-8B-Instruct-Q4_K_M.gguf.part2",
+    "bytes": 2000000000
+   },
+   {
+    "name": "Qwen3VL-8B-Instruct-Q4_K_M.gguf.part3",
+    "bytes": 1027784800
+   }
+  ]
+ },
+ {
+  "level": "max",
+  "name": "mmproj-Qwen3VL-8B-Instruct-Q8_0.gguf",
+  "bytes": 752289728,
+  "sha256": "c6ba85508d82f42590e6eb77d5340369ab6fecf107a7561d809523d8aa5f3bfd",
+  "from": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF/resolve/f982a07559d4a2f6c8744d840bf6fccab30eea96/mmproj-Qwen3VL-8B-Instruct-Q8_0.gguf",
+  "parts": null
+ }
+]
